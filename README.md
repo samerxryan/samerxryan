@@ -6,7 +6,7 @@
 -  <em>Cloud & DevOps-oriented Systems and Software Engineer with a strong foundation in infrastructure, networking, and full-stack development.
 I leverage my understanding of systems and networks to design and manage scalable cloud environments, implement monitoring and SIEM solutions, and automate infrastructure and incident management processes. I also build high-performance applications across web, mobile, and desktop platforms.</em>
 
-## 📊 GitHub Stats & Trophies
+## GitHub Stats & Trophies
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samerxryan"><img src="https://www.gitskins.com/api/section/stats?username=samerxryan&theme=github-dark&mode=dark" alt="samerxryan's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=samerxryan&theme=nightowl&hide_border=true&cache_seconds=86400" alt="samerxryan's GitHub Streak" width="49%" />
