@@ -3,7 +3,8 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>Cloud & DevOps-oriented Systems and Software Engineer with a strong foundation in infrastructure, networking, and full-stack development.
+I leverage my understanding of systems and networks to design and manage scalable cloud environments, implement monitoring and SIEM solutions, and automate infrastructure and incident management processes. I also build high-performance applications across web, mobile, and desktop platforms.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
